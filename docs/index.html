@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_1ea3a0274f13f9c1324d569ab63b7b58 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.5/d3.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_1ea3a0274f13f9c1324d569ab63b7b58" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_1ea3a0274f13f9c1324d569ab63b7b58 = L.map(
+                "map_1ea3a0274f13f9c1324d569ab63b7b58",
+                {
+                    center: [35.531726443253966, 9.836349356746032],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_1b808e3fc3b7ba403b7531ddb5f55bcc = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_1b808e3fc3b7ba403b7531ddb5f55bcc.addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+            var circle_marker_d8d23bb1e5105528752523a5b07e0ef4 = L.circleMarker(
+                [36.86695253333333, 10.167062428571429],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#078400ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_f1c491883dac1406a49db079758659c4 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_fe24d435f99fa0a1cab1728f07e4da2b = $(`<div id="html_fe24d435f99fa0a1cab1728f07e4da2b" style="width: 100.0%; height: 100.0%;"><b>Ariana</b><br>Gouvernorat : Ariana<br>Score reel moyen : 49.11<br>Score predit moyen : 49.22</div>`)[0];
+                popup_f1c491883dac1406a49db079758659c4.setContent(html_fe24d435f99fa0a1cab1728f07e4da2b);
+            
+        
+
+        circle_marker_d8d23bb1e5105528752523a5b07e0ef4.bindPopup(popup_f1c491883dac1406a49db079758659c4)
+        ;
+
+        
+    
+    
+            var circle_marker_e88f51a760b2cf416c360a125840af81 = L.circleMarker(
+                [36.723783361904765, 9.178572676190477],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff8000ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_34e079993478ef43fdd9707391d951b0 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_e8edff8c4af6fdfd747834785d272127 = $(`<div id="html_e8edff8c4af6fdfd747834785d272127" style="width: 100.0%; height: 100.0%;"><b>Beja</b><br>Gouvernorat : Beja<br>Score reel moyen : 65.45<br>Score predit moyen : 65.00</div>`)[0];
+                popup_34e079993478ef43fdd9707391d951b0.setContent(html_e8edff8c4af6fdfd747834785d272127);
+            
+        
+
+        circle_marker_e88f51a760b2cf416c360a125840af81.bindPopup(popup_34e079993478ef43fdd9707391d951b0)
+        ;
+
+        
+    
+    
+            var circle_marker_01fbcea6c6833623d98621565d067c15 = L.circleMarker(
+                [36.747669704761904, 10.225552933333335],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#008000ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_e1ccec61c3f877f2dd211b99958fb20c = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_a33f883d11e447bfc3db14f9b875df5d = $(`<div id="html_a33f883d11e447bfc3db14f9b875df5d" style="width: 100.0%; height: 100.0%;"><b>Ben Arous</b><br>Gouvernorat : Ben Arous<br>Score reel moyen : 48.56<br>Score predit moyen : 48.89</div>`)[0];
+                popup_e1ccec61c3f877f2dd211b99958fb20c.setContent(html_a33f883d11e447bfc3db14f9b875df5d);
+            
+        
+
+        circle_marker_01fbcea6c6833623d98621565d067c15.bindPopup(popup_e1ccec61c3f877f2dd211b99958fb20c)
+        ;
+
+        
+    
+    
+            var circle_marker_718719d5a0b5dca0245e49d159eaadc9 = L.circleMarker(
+                [37.27117175238095, 9.877586276190476],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#95ca00ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_f3248250406cfd80c1ac6c04c4d45b92 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_58373af550a2cdfb2602025dc0c74317 = $(`<div id="html_58373af550a2cdfb2602025dc0c74317" style="width: 100.0%; height: 100.0%;"><b>Bizerte</b><br>Gouvernorat : Bizerte<br>Score reel moyen : 54.91<br>Score predit moyen : 55.17</div>`)[0];
+                popup_f3248250406cfd80c1ac6c04c4d45b92.setContent(html_58373af550a2cdfb2602025dc0c74317);
+            
+        
+
+        circle_marker_718719d5a0b5dca0245e49d159eaadc9.bindPopup(popup_f3248250406cfd80c1ac6c04c4d45b92)
+        ;
+
+        
+    
+    
+            var circle_marker_6d4ffc93d55f462360f8948ab8edb12c = L.circleMarker(
+                [33.8800145047619, 10.090905304761906],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7a00ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_e51d47c9248ac45df46c4a1a6cdadc91 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_d3723805e1394212830fb392de00c17d = $(`<div id="html_d3723805e1394212830fb392de00c17d" style="width: 100.0%; height: 100.0%;"><b>Gabes</b><br>Gouvernorat : Gabes<br>Score reel moyen : 65.53<br>Score predit moyen : 65.24</div>`)[0];
+                popup_e51d47c9248ac45df46c4a1a6cdadc91.setContent(html_d3723805e1394212830fb392de00c17d);
+            
+        
+
+        circle_marker_6d4ffc93d55f462360f8948ab8edb12c.bindPopup(popup_e51d47c9248ac45df46c4a1a6cdadc91)
+        ;
+
+        
+    
+    
+            var circle_marker_df6822f33254bda12dd1dfd78a40d8e6 = L.circleMarker(
+                [34.42686787619048, 8.787279066666667],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0300ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_d615d1877150982fc03af8b0b1aa4806 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_7149d7681a4dfd9000b9da8cc9b1e094 = $(`<div id="html_7149d7681a4dfd9000b9da8cc9b1e094" style="width: 100.0%; height: 100.0%;"><b>Gafsa</b><br>Gouvernorat : Gafsa<br>Score reel moyen : 70.58<br>Score predit moyen : 70.24</div>`)[0];
+                popup_d615d1877150982fc03af8b0b1aa4806.setContent(html_7149d7681a4dfd9000b9da8cc9b1e094);
+            
+        
+
+        circle_marker_df6822f33254bda12dd1dfd78a40d8e6.bindPopup(popup_d615d1877150982fc03af8b0b1aa4806)
+        ;
+
+        
+    
+    
+            var circle_marker_c146e96f6de57f69ffbc5a8c9ca62d65 = L.circleMarker(
+                [36.501505209523806, 8.779663304761904],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7500ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_6f1a19ddd75dd3e2c8478ae6f87bc0d8 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_f4528f745e837bfd69bf670a4f167d17 = $(`<div id="html_f4528f745e837bfd69bf670a4f167d17" style="width: 100.0%; height: 100.0%;"><b>Jendouba</b><br>Gouvernorat : Jendouba<br>Score reel moyen : 65.35<br>Score predit moyen : 65.46</div>`)[0];
+                popup_6f1a19ddd75dd3e2c8478ae6f87bc0d8.setContent(html_f4528f745e837bfd69bf670a4f167d17);
+            
+        
+
+        circle_marker_c146e96f6de57f69ffbc5a8c9ca62d65.bindPopup(popup_6f1a19ddd75dd3e2c8478ae6f87bc0d8)
+        ;
+
+        
+    
+    
+            var circle_marker_1b21c722f6e903a7949b44a81a45c122 = L.circleMarker(
+                [35.6779778, 10.096493609523808],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffb000ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_1e4d24b8386202acfc57fe02d761a6e0 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_afca7425a3a7e9f63b0b2220cdf05160 = $(`<div id="html_afca7425a3a7e9f63b0b2220cdf05160" style="width: 100.0%; height: 100.0%;"><b>Kairouan</b><br>Gouvernorat : Kairouan<br>Score reel moyen : 63.50<br>Score predit moyen : 62.97</div>`)[0];
+                popup_1e4d24b8386202acfc57fe02d761a6e0.setContent(html_afca7425a3a7e9f63b0b2220cdf05160);
+            
+        
+
+        circle_marker_1b21c722f6e903a7949b44a81a45c122.bindPopup(popup_1e4d24b8386202acfc57fe02d761a6e0)
+        ;
+
+        
+    
+    
+            var circle_marker_624ace63147887dfc6f729c74a0b3edc = L.circleMarker(
+                [35.16595852380952, 8.833329342857143],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff3e00ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_892aa0b0c7921942c9485d233262d608 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_6013b17e55b24436479aeb960ddf4df3 = $(`<div id="html_6013b17e55b24436479aeb960ddf4df3" style="width: 100.0%; height: 100.0%;"><b>Kasserine</b><br>Gouvernorat : Kasserine<br>Score reel moyen : 67.68<br>Score predit moyen : 67.76</div>`)[0];
+                popup_892aa0b0c7921942c9485d233262d608.setContent(html_6013b17e55b24436479aeb960ddf4df3);
+            
+        
+
+        circle_marker_624ace63147887dfc6f729c74a0b3edc.bindPopup(popup_892aa0b0c7921942c9485d233262d608)
+        ;
+
+        
+    
+    
+            var circle_marker_3a932b89e98a1e3e07f73a094317e43f = L.circleMarker(
+                [33.7030722, 8.963838742857144],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff3400ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_050450b09dd6f7a4fd68692d8537efb5 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_7fed8e25a3bcd65bb102b43b28a89db6 = $(`<div id="html_7fed8e25a3bcd65bb102b43b28a89db6" style="width: 100.0%; height: 100.0%;"><b>Kebili</b><br>Gouvernorat : Kebili<br>Score reel moyen : 68.02<br>Score predit moyen : 68.17</div>`)[0];
+                popup_050450b09dd6f7a4fd68692d8537efb5.setContent(html_7fed8e25a3bcd65bb102b43b28a89db6);
+            
+        
+
+        circle_marker_3a932b89e98a1e3e07f73a094317e43f.bindPopup(popup_050450b09dd6f7a4fd68692d8537efb5)
+        ;
+
+        
+    
+    
+            var circle_marker_c3a336e4d02bdd9d55b4f90f822ccc78 = L.circleMarker(
+                [36.16819438095238, 8.704849238095239],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6800ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_64a78201436a5b4ad95862eb878023e9 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_b05749d42df604eba7c9b803db24dbf5 = $(`<div id="html_b05749d42df604eba7c9b803db24dbf5" style="width: 100.0%; height: 100.0%;"><b>Le Kef</b><br>Gouvernorat : Kef<br>Score reel moyen : 65.33<br>Score predit moyen : 66.02</div>`)[0];
+                popup_64a78201436a5b4ad95862eb878023e9.setContent(html_b05749d42df604eba7c9b803db24dbf5);
+            
+        
+
+        circle_marker_c3a336e4d02bdd9d55b4f90f822ccc78.bindPopup(popup_64a78201436a5b4ad95862eb878023e9)
+        ;
+
+        
+    
+    
+            var circle_marker_bb1943c98b82a14748770aed20b743ca = L.circleMarker(
+                [35.50278397142857, 11.059869057142857],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9bcd00ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_016ec0d007cf38d0b26969f53013a05c = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_ab04ec2d97b89130be03e8a42efd8c9b = $(`<div id="html_ab04ec2d97b89130be03e8a42efd8c9b" style="width: 100.0%; height: 100.0%;"><b>Mahdia</b><br>Gouvernorat : Mahdia<br>Score reel moyen : 55.85<br>Score predit moyen : 55.41</div>`)[0];
+                popup_016ec0d007cf38d0b26969f53013a05c.setContent(html_ab04ec2d97b89130be03e8a42efd8c9b);
+            
+        
+
+        circle_marker_bb1943c98b82a14748770aed20b743ca.bindPopup(popup_016ec0d007cf38d0b26969f53013a05c)
+        ;
+
+        
+    
+    
+            var circle_marker_a56d3125ae78861871de36c45f420afb = L.circleMarker(
+                [36.81490888571429, 10.084409809523809],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#038200ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_53864fcaf7b5327ae22a5fa3b2da0142 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_6033d42f7a4f9ae13ab722f53c9aacd1 = $(`<div id="html_6033d42f7a4f9ae13ab722f53c9aacd1" style="width: 100.0%; height: 100.0%;"><b>Manouba</b><br>Gouvernorat : Manouba<br>Score reel moyen : 48.24<br>Score predit moyen : 49.05</div>`)[0];
+                popup_53864fcaf7b5327ae22a5fa3b2da0142.setContent(html_6033d42f7a4f9ae13ab722f53c9aacd1);
+            
+        
+
+        circle_marker_a56d3125ae78861871de36c45f420afb.bindPopup(popup_53864fcaf7b5327ae22a5fa3b2da0142)
+        ;
+
+        
+    
+    
+            var circle_marker_8c16c45b2089934ee5efd4147d554850 = L.circleMarker(
+                [33.355357866666665, 10.508835247619048],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7a00ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_5aa2b3250864f5dd1040d667c9042c5a = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_a83158f8b8fea99de89064debeb839d7 = $(`<div id="html_a83158f8b8fea99de89064debeb839d7" style="width: 100.0%; height: 100.0%;"><b>Medenine</b><br>Gouvernorat : Medenine<br>Score reel moyen : 65.02<br>Score predit moyen : 65.23</div>`)[0];
+                popup_5aa2b3250864f5dd1040d667c9042c5a.setContent(html_a83158f8b8fea99de89064debeb839d7);
+            
+        
+
+        circle_marker_8c16c45b2089934ee5efd4147d554850.bindPopup(popup_5aa2b3250864f5dd1040d667c9042c5a)
+        ;
+
+        
+    
+    
+            var circle_marker_4897d82368e0e0ee15aeb5027c181aaf = L.circleMarker(
+                [35.757782761904764, 10.808081371428571],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6eb700ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_9fc543cb8330261e1b41592e7a375e23 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_aaa39fbb65cc3343b9c99f174ac4cfb3 = $(`<div id="html_aaa39fbb65cc3343b9c99f174ac4cfb3" style="width: 100.0%; height: 100.0%;"><b>Monastir</b><br>Gouvernorat : Monastir<br>Score reel moyen : 53.36<br>Score predit moyen : 53.54</div>`)[0];
+                popup_9fc543cb8330261e1b41592e7a375e23.setContent(html_aaa39fbb65cc3343b9c99f174ac4cfb3);
+            
+        
+
+        circle_marker_4897d82368e0e0ee15aeb5027c181aaf.bindPopup(popup_9fc543cb8330261e1b41592e7a375e23)
+        ;
+
+        
+    
+    
+            var circle_marker_67550bc928c8f1875bca4eab615f52f2 = L.circleMarker(
+                [36.457111257142856, 10.736442542857144],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#038200ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_279fa9346ea19942d9e887eb590eb40b = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_f043f057a9eb563153dfae99cdd6a6a9 = $(`<div id="html_f043f057a9eb563153dfae99cdd6a6a9" style="width: 100.0%; height: 100.0%;"><b>Nabeul</b><br>Gouvernorat : Nabeul<br>Score reel moyen : 49.00<br>Score predit moyen : 49.02</div>`)[0];
+                popup_279fa9346ea19942d9e887eb590eb40b.setContent(html_f043f057a9eb563153dfae99cdd6a6a9);
+            
+        
+
+        circle_marker_67550bc928c8f1875bca4eab615f52f2.bindPopup(popup_279fa9346ea19942d9e887eb590eb40b)
+        ;
+
+        
+    
+    
+            var circle_marker_3088ef8ebcbc33b9945137203b3c02bf = L.circleMarker(
+                [34.74208698095238, 10.760737238095238],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#70b800ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_29df13270cdf0a95ac3ee9a216e743da = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_89a25cbdde1ad91ad1e76399308d4b10 = $(`<div id="html_89a25cbdde1ad91ad1e76399308d4b10" style="width: 100.0%; height: 100.0%;"><b>Sfax</b><br>Gouvernorat : Sfax<br>Score reel moyen : 53.50<br>Score predit moyen : 53.62</div>`)[0];
+                popup_29df13270cdf0a95ac3ee9a216e743da.setContent(html_89a25cbdde1ad91ad1e76399308d4b10);
+            
+        
+
+        circle_marker_3088ef8ebcbc33b9945137203b3c02bf.bindPopup(popup_29df13270cdf0a95ac3ee9a216e743da)
+        ;
+
+        
+    
+    
+            var circle_marker_37502b71a2006d139b1327154e6f0fce = L.circleMarker(
+                [35.039113161904766, 9.488328752380953],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6100ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_72cc29bb596298a1352d78adc5ec40e3 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_93df16b9611ddce3ff26edc2cd12a633 = $(`<div id="html_93df16b9611ddce3ff26edc2cd12a633" style="width: 100.0%; height: 100.0%;"><b>Sidi Bouzid</b><br>Gouvernorat : Sidi Bouzid<br>Score reel moyen : 66.30<br>Score predit moyen : 66.28</div>`)[0];
+                popup_72cc29bb596298a1352d78adc5ec40e3.setContent(html_93df16b9611ddce3ff26edc2cd12a633);
+            
+        
+
+        circle_marker_37502b71a2006d139b1327154e6f0fce.bindPopup(popup_72cc29bb596298a1352d78adc5ec40e3)
+        ;
+
+        
+    
+    
+            var circle_marker_87be541be3e837cbb66425e0488cfed0 = L.circleMarker(
+                [36.083603961904764, 9.364449257142857],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff8900ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_6f8c5c99f352a361288c79ff0482a3bb = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_8abe6583a1d7327ed8c0a50a6e29dc6b = $(`<div id="html_8abe6583a1d7327ed8c0a50a6e29dc6b" style="width: 100.0%; height: 100.0%;"><b>Siliana</b><br>Gouvernorat : Siliana<br>Score reel moyen : 64.96<br>Score predit moyen : 64.63</div>`)[0];
+                popup_6f8c5c99f352a361288c79ff0482a3bb.setContent(html_8abe6583a1d7327ed8c0a50a6e29dc6b);
+            
+        
+
+        circle_marker_87be541be3e837cbb66425e0488cfed0.bindPopup(popup_6f8c5c99f352a361288c79ff0482a3bb)
+        ;
+
+        
+    
+    
+            var circle_marker_916f5732f585afb4c25fa7f2401a92cd = L.circleMarker(
+                [35.824659276190474, 10.639387752380953],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7cbe00ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_4fcb79b77c45b4d3530e7efffda42b7b = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_5ca3d9a4f99efb3f14f2da63725375ed = $(`<div id="html_5ca3d9a4f99efb3f14f2da63725375ed" style="width: 100.0%; height: 100.0%;"><b>Sousse</b><br>Gouvernorat : Sousse<br>Score reel moyen : 54.05<br>Score predit moyen : 54.12</div>`)[0];
+                popup_4fcb79b77c45b4d3530e7efffda42b7b.setContent(html_5ca3d9a4f99efb3f14f2da63725375ed);
+            
+        
+
+        circle_marker_916f5732f585afb4c25fa7f2401a92cd.bindPopup(popup_4fcb79b77c45b4d3530e7efffda42b7b)
+        ;
+
+        
+    
+    
+            var circle_marker_fd0fc84fd6e8244cb8952e40253f75bb = L.circleMarker(
+                [32.92900685714286, 10.453417247619049],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_2e4a6b0c69ff1c327e0c497643be4f68 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_2e3ecb4c81e973ddacea207e9701b97b = $(`<div id="html_2e3ecb4c81e973ddacea207e9701b97b" style="width: 100.0%; height: 100.0%;"><b>Tataouine</b><br>Gouvernorat : Tataouine<br>Score reel moyen : 71.41<br>Score predit moyen : 70.38</div>`)[0];
+                popup_2e4a6b0c69ff1c327e0c497643be4f68.setContent(html_2e3ecb4c81e973ddacea207e9701b97b);
+            
+        
+
+        circle_marker_fd0fc84fd6e8244cb8952e40253f75bb.bindPopup(popup_2e4a6b0c69ff1c327e0c497643be4f68)
+        ;
+
+        
+    
+    
+            var circle_marker_7e69e0d7a3a7b132cf4e69faa0cdc202 = L.circleMarker(
+                [33.91660904761905, 8.1331332],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0200ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_89fd5cc55752933cbf6aafbab4fafc31 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_320f5116e93a241ef0c7eba6b0cc845b = $(`<div id="html_320f5116e93a241ef0c7eba6b0cc845b" style="width: 100.0%; height: 100.0%;"><b>Tozeur</b><br>Gouvernorat : Tozeur<br>Score reel moyen : 70.70<br>Score predit moyen : 70.29</div>`)[0];
+                popup_89fd5cc55752933cbf6aafbab4fafc31.setContent(html_320f5116e93a241ef0c7eba6b0cc845b);
+            
+        
+
+        circle_marker_7e69e0d7a3a7b132cf4e69faa0cdc202.bindPopup(popup_89fd5cc55752933cbf6aafbab4fafc31)
+        ;
+
+        
+    
+    
+            var circle_marker_e53312cb60f6dd83ddb0ac4342e20b81 = L.circleMarker(
+                [36.8031974, 10.182861561904762],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0a8500ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_71351fdcbd6d87f79482c125688183b0 = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_61936be2f80e738580f70e401b29e75d = $(`<div id="html_61936be2f80e738580f70e401b29e75d" style="width: 100.0%; height: 100.0%;"><b>Tunis</b><br>Gouvernorat : Tunis<br>Score reel moyen : 49.02<br>Score predit moyen : 49.34</div>`)[0];
+                popup_71351fdcbd6d87f79482c125688183b0.setContent(html_61936be2f80e738580f70e401b29e75d);
+            
+        
+
+        circle_marker_e53312cb60f6dd83ddb0ac4342e20b81.bindPopup(popup_71351fdcbd6d87f79482c125688183b0)
+        ;
+
+        
+    
+    
+            var circle_marker_fb17e2a47801f8ce8fc8bd5514ffbb68 = L.circleMarker(
+                [36.40204536190476, 10.147298600000001],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#038200ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 0.5}
+            ).addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+        
+    
+        var popup_50e38e58a7234cfd9549e4da2b5826ff = L.popup({
+  "maxWidth": 220,
+});
+
+        
+            
+                var html_1e49260e60888aa4ed1cbc4731272f7e = $(`<div id="html_1e49260e60888aa4ed1cbc4731272f7e" style="width: 100.0%; height: 100.0%;"><b>Zaghouan</b><br>Gouvernorat : Zaghouan<br>Score reel moyen : 47.36<br>Score predit moyen : 49.04</div>`)[0];
+                popup_50e38e58a7234cfd9549e4da2b5826ff.setContent(html_1e49260e60888aa4ed1cbc4731272f7e);
+            
+        
+
+        circle_marker_fb17e2a47801f8ce8fc8bd5514ffbb68.bindPopup(popup_50e38e58a7234cfd9549e4da2b5826ff)
+        ;
+
+        
+    
+    
+    var color_map_4a7d8dc20e21fc0a6b0e067e30c394e0 = {};
+
+    
+    color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.color = d3.scale.threshold()
+              .domain([48.8925380952381, 48.93560709800554, 48.97867610077298, 49.02174510354042, 49.06481410630786, 49.1078831090753, 49.15095211184274, 49.19402111461018, 49.23709011737762, 49.28015912014506, 49.3232281229125, 49.366297125679935, 49.409366128447374, 49.45243513121482, 49.49550413398226, 49.5385731367497, 49.581642139517136, 49.624711142284575, 49.66778014505201, 49.71084914781945, 49.75391815058689, 49.79698715335433, 49.840056156121776, 49.883125158889214, 49.92619416165665, 49.96926316442409, 50.01233216719153, 50.05540116995897, 50.09847017272641, 50.14153917549385, 50.18460817826129, 50.22767718102873, 50.27074618379617, 50.31381518656361, 50.35688418933105, 50.39995319209849, 50.443022194865925, 50.486091197633364, 50.5291602004008, 50.57222920316825, 50.61529820593569, 50.658367208703126, 50.701436211470565, 50.744505214238, 50.78757421700544, 50.83064321977288, 50.87371222254032, 50.916781225307766, 50.959850228075204, 51.00291923084264, 51.04598823361008, 51.08905723637752, 51.13212623914496, 51.1751952419124, 51.21826424467984, 51.26133324744728, 51.30440225021472, 51.34747125298216, 51.3905402557496, 51.43360925851704, 51.476678261284476, 51.519747264051915, 51.562816266819354, 51.60588526958679, 51.64895427235424, 51.69202327512168, 51.735092277889116, 51.778161280656555, 51.82123028342399, 51.86429928619143, 51.90736828895887, 51.95043729172631, 51.993506294493756, 52.036575297261194, 52.07964430002863, 52.12271330279607, 52.16578230556351, 52.20885130833095, 52.25192031109839, 52.29498931386583, 52.338058316633266, 52.38112731940071, 52.42419632216815, 52.46726532493559, 52.51033432770303, 52.553403330470466, 52.596472333237905, 52.639541336005344, 52.68261033877278, 52.72567934154023, 52.76874834430767, 52.811817347075106, 52.854886349842545, 52.89795535260998, 52.94102435537742, 52.98409335814486, 53.0271623609123, 53.07023136367974, 53.113300366447184, 53.15636936921462, 53.19943837198206, 53.2425073747495, 53.28557637751694, 53.32864538028438, 53.37171438305182, 53.414783385819256, 53.4578523885867, 53.50092139135414, 53.54399039412158, 53.58705939688902, 53.630128399656456, 53.673197402423895, 53.716266405191334, 53.75933540795877, 53.80240441072621, 53.84547341349365, 53.888542416261096, 53.931611419028535, 53.97468042179597, 54.01774942456341, 54.06081842733085, 54.10388743009829, 54.14695643286573, 54.190025435633174, 54.23309443840061, 54.27616344116805, 54.31923244393549, 54.36230144670293, 54.40537044947037, 54.44843945223781, 54.491508455005246, 54.534577457772684, 54.57764646054013, 54.62071546330757, 54.66378446607501, 54.706853468842446, 54.749922471609885, 54.792991474377324, 54.83606047714476, 54.87912947991221, 54.92219848267965, 54.965267485447086, 55.008336488214525, 55.05140549098196, 55.0944744937494, 55.13754349651684, 55.18061249928428, 55.22368150205172, 55.26675050481916, 55.3098195075866, 55.35288851035404, 55.39595751312148, 55.43902651588892, 55.48209551865636, 55.5251645214238, 55.568233524191236, 55.611302526958674, 55.65437152972612, 55.69744053249356, 55.740509535261, 55.783578538028436, 55.826647540795875, 55.869716543563314, 55.91278554633075, 55.95585454909819, 55.99892355186563, 56.041992554633076, 56.085061557400515, 56.12813056016795, 56.17119956293539, 56.21426856570283, 56.25733756847027, 56.30040657123771, 56.34347557400515, 56.38654457677259, 56.42961357954003, 56.47268258230747, 56.51575158507491, 56.55882058784235, 56.60188959060979, 56.644958593377225, 56.688027596144664, 56.7310965989121, 56.77416560167955, 56.81723460444699, 56.860303607214426, 56.903372609981865, 56.946441612749304, 56.98951061551674, 57.03257961828418, 57.07564862105163, 57.118717623819066, 57.161786626586505, 57.20485562935394, 57.24792463212138, 57.29099363488882, 57.33406263765626, 57.3771316404237, 57.42020064319114, 57.463269645958576, 57.50633864872602, 57.54940765149346, 57.5924766542609, 57.63554565702834, 57.67861465979578, 57.721683662563215, 57.764752665330654, 57.8078216680981, 57.85089067086554, 57.89395967363298, 57.937028676400416, 57.980097679167855, 58.023166681935294, 58.06623568470273, 58.10930468747017, 58.15237369023761, 58.19544269300505, 58.23851169577249, 58.28158069853993, 58.32464970130737, 58.36771870407481, 58.41078770684225, 58.45385670960969, 58.49692571237713, 58.53999471514457, 58.58306371791201, 58.62613272067945, 58.66920172344689, 58.71227072621433, 58.75533972898177, 58.798408731749205, 58.841477734516644, 58.88454673728408, 58.92761574005153, 58.97068474281896, 59.013753745586406, 59.056822748353845, 59.099891751121284, 59.14296075388872, 59.18602975665616, 59.22909875942361, 59.272167762191046, 59.315236764958485, 59.35830576772592, 59.40137477049336, 59.4444437732608, 59.48751277602824, 59.53058177879568, 59.57365078156312, 59.616719784330556, 59.659788787097995, 59.70285778986543, 59.74592679263288, 59.78899579540032, 59.83206479816776, 59.875133800935195, 59.918202803702634, 59.96127180647008, 60.00434080923752, 60.04740981200496, 60.090478814772396, 60.133547817539835, 60.176616820307274, 60.21968582307471, 60.26275482584215, 60.30582382860959, 60.34889283137703, 60.39196183414447, 60.43503083691191, 60.47809983967935, 60.52116884244679, 60.56423784521423, 60.60730684798167, 60.65037585074911, 60.69344485351655, 60.73651385628399, 60.77958285905143, 60.82265186181887, 60.86572086458631, 60.90878986735375, 60.951858870121185, 60.994927872888624, 61.03799687565606, 61.0810658784235, 61.12413488119094, 61.167203883958386, 61.210272886725825, 61.253341889493264, 61.2964108922607, 61.33947989502814, 61.38254889779558, 61.425617900563026, 61.468686903330465, 61.5117559060979, 61.55482490886534, 61.59789391163278, 61.64096291440022, 61.68403191716766, 61.7271009199351, 61.770169922702536, 61.813238925469975, 61.85630792823741, 61.89937693100486, 61.9424459337723, 61.98551493653974, 62.028583939307175, 62.071652942074614, 62.11472194484206, 62.15779094760949, 62.20085995037694, 62.243928953144376, 62.286997955911815, 62.330066958679254, 62.37313596144669, 62.41620496421413, 62.45927396698157, 62.50234296974901, 62.54541197251645, 62.588480975283886, 62.63154997805133, 62.67461898081877, 62.71768798358621, 62.76075698635365, 62.80382598912109, 62.84689499188853, 62.889963994655965, 62.93303299742341, 62.97610200019085, 63.01917100295829, 63.06224000572573, 63.105309008493165, 63.148378011260604, 63.19144701402804, 63.23451601679548, 63.27758501956292, 63.320654022330366, 63.363723025097805, 63.406792027865244, 63.44986103063268, 63.49293003340012, 63.53599903616756, 63.579068038935, 63.622137041702445, 63.66520604446988, 63.70827504723732, 63.75134405000476, 63.7944130527722, 63.83748205553964, 63.88055105830708, 63.923620061074516, 63.966689063841955, 64.0097580666094, 64.05282706937683, 64.09589607214427, 64.13896507491171, 64.18203407767916, 64.2251030804466, 64.26817208321404, 64.31124108598148, 64.35431008874892, 64.39737909151636, 64.4404480942838, 64.48351709705123, 64.52658609981867, 64.56965510258611, 64.61272410535355, 64.65579310812099, 64.69886211088843, 64.74193111365587, 64.7850001164233, 64.82806911919074, 64.87113812195818, 64.91420712472564, 64.95727612749306, 65.00034513026051, 65.04341413302795, 65.08648313579539, 65.12955213856283, 65.17262114133027, 65.2156901440977, 65.25875914686515, 65.30182814963258, 65.34489715240002, 65.38796615516746, 65.4310351579349, 65.47410416070234, 65.51717316346978, 65.56024216623723, 65.60331116900466, 65.64638017177211, 65.68944917453953, 65.73251817730699, 65.77558718007442, 65.81865618284186, 65.8617251856093, 65.90479418837674, 65.94786319114418, 65.99093219391162, 66.03400119667906, 66.0770701994465, 66.12013920221393, 66.16320820498137, 66.20627720774881, 66.24934621051625, 66.29241521328369, 66.33548421605113, 66.37855321881858, 66.421622221586, 66.46469122435346, 66.5077602271209, 66.55082922988834, 66.59389823265577, 66.63696723542321, 66.68003623819065, 66.72310524095809, 66.76617424372553, 66.80924324649297, 66.85231224926041, 66.89538125202785, 66.93845025479528, 66.98151925756272, 67.02458826033018, 67.0676572630976, 67.11072626586505, 67.15379526863249, 67.19686427139993, 67.23993327416736, 67.28300227693481, 67.32607127970225, 67.36914028246969, 67.41220928523713, 67.45527828800456, 67.498347290772, 67.54141629353944, 67.58448529630688, 67.62755429907432, 67.67062330184176, 67.7136923046092, 67.75676130737665, 67.79983031014407, 67.84289931291153, 67.88596831567895, 67.9290373184464, 67.97210632121384, 68.01517532398128, 68.05824432674872, 68.10131332951616, 68.1443823322836, 68.18745133505104, 68.23052033781848, 68.27358934058591, 68.31665834335335, 68.35972734612079, 68.40279634888823, 68.44586535165567, 68.48893435442311, 68.53200335719055, 68.575072359958, 68.61814136272544, 68.66121036549288, 68.7042793682603, 68.74734837102775, 68.7904173737952, 68.83348637656263, 68.87655537933007, 68.91962438209751, 68.96269338486495, 69.00576238763239, 69.04883139039983, 69.09190039316726, 69.1349693959347, 69.17803839870214, 69.2211074014696, 69.26417640423702, 69.30724540700447, 69.3503144097719, 69.39338341253935, 69.43645241530679, 69.47952141807423, 69.52259042084167, 69.5656594236091, 69.60872842637654, 69.65179742914398, 69.69486643191142, 69.73793543467886, 69.7810044374463, 69.82407344021374, 69.86714244298119, 69.91021144574862, 69.95328044851605, 69.99634945128349, 70.03941845405095, 70.08248745681837, 70.12555645958582, 70.16862546235326, 70.2116944651207, 70.25476346788814, 70.29783247065558, 70.34090147342302, 70.38397047619046])
+              .range(['#008000ff', '#018100ff', '#028100ff', '#038200ff', '#048200ff', '#058300ff', '#068300ff', '#078400ff', '#088400ff', '#098500ff', '#0a8500ff', '#0b8600ff', '#0c8600ff', '#0d8700ff', '#0e8700ff', '#0f8800ff', '#108800ff', '#118900ff', '#128900ff', '#138a00ff', '#148a00ff', '#158b00ff', '#168b00ff', '#178c00ff', '#188c00ff', '#198d00ff', '#1a8d00ff', '#1b8e00ff', '#1c8e00ff', '#1d8f00ff', '#1e8f00ff', '#1f9000ff', '#209000ff', '#219100ff', '#229100ff', '#239200ff', '#249200ff', '#259300ff', '#269300ff', '#289400ff', '#299400ff', '#2a9500ff', '#2b9500ff', '#2c9600ff', '#2d9600ff', '#2e9700ff', '#2f9800ff', '#309800ff', '#319900ff', '#329900ff', '#339a00ff', '#349a00ff', '#359b00ff', '#369b00ff', '#379c00ff', '#389c00ff', '#399d00ff', '#3a9d00ff', '#3b9e00ff', '#3c9e00ff', '#3d9f00ff', '#3e9f00ff', '#3fa000ff', '#40a000ff', '#41a100ff', '#42a100ff', '#43a200ff', '#44a200ff', '#45a300ff', '#46a300ff', '#47a400ff', '#48a400ff', '#49a500ff', '#4aa500ff', '#4ba600ff', '#4ca600ff', '#4da700ff', '#4fa700ff', '#50a800ff', '#51a800ff', '#52a900ff', '#53a900ff', '#54aa00ff', '#55aa00ff', '#56ab00ff', '#57ab00ff', '#58ac00ff', '#59ac00ff', '#5aad00ff', '#5bad00ff', '#5cae00ff', '#5daf00ff', '#5eaf00ff', '#5fb000ff', '#60b000ff', '#61b100ff', '#62b100ff', '#63b200ff', '#64b200ff', '#65b300ff', '#66b300ff', '#67b400ff', '#68b400ff', '#69b500ff', '#6ab500ff', '#6bb600ff', '#6cb600ff', '#6db700ff', '#6eb700ff', '#6fb800ff', '#70b800ff', '#71b900ff', '#72b900ff', '#73ba00ff', '#74ba00ff', '#75bb00ff', '#77bb00ff', '#78bc00ff', '#79bc00ff', '#7abd00ff', '#7bbd00ff', '#7cbe00ff', '#7dbe00ff', '#7ebf00ff', '#7fbf00ff', '#80c000ff', '#81c000ff', '#82c100ff', '#83c100ff', '#84c200ff', '#85c200ff', '#86c300ff', '#87c300ff', '#88c400ff', '#89c400ff', '#8ac500ff', '#8bc500ff', '#8cc600ff', '#8dc700ff', '#8ec700ff', '#8fc800ff', '#90c800ff', '#91c900ff', '#92c900ff', '#93ca00ff', '#94ca00ff', '#95cb00ff', '#96cb00ff', '#97cc00ff', '#98cc00ff', '#99cd00ff', '#9acd00ff', '#9bce00ff', '#9cce00ff', '#9ecf00ff', '#9fcf00ff', '#a0d000ff', '#a1d000ff', '#a2d100ff', '#a3d100ff', '#a4d200ff', '#a5d200ff', '#a6d300ff', '#a7d300ff', '#a8d400ff', '#a9d400ff', '#aad500ff', '#abd500ff', '#acd600ff', '#add600ff', '#aed700ff', '#afd700ff', '#b0d800ff', '#b1d800ff', '#b2d900ff', '#b3d900ff', '#b4da00ff', '#b5da00ff', '#b6db00ff', '#b7db00ff', '#b8dc00ff', '#b9dc00ff', '#badd00ff', '#bbde00ff', '#bcde00ff', '#bddf00ff', '#bedf00ff', '#bfe000ff', '#c0e000ff', '#c1e100ff', '#c2e100ff', '#c3e200ff', '#c5e200ff', '#c6e300ff', '#c7e300ff', '#c8e400ff', '#c9e400ff', '#cae500ff', '#cbe500ff', '#cce600ff', '#cde600ff', '#cee700ff', '#cfe700ff', '#d0e800ff', '#d1e800ff', '#d2e900ff', '#d3e900ff', '#d4ea00ff', '#d5ea00ff', '#d6eb00ff', '#d7eb00ff', '#d8ec00ff', '#d9ec00ff', '#daed00ff', '#dbed00ff', '#dcee00ff', '#ddee00ff', '#deef00ff', '#dfef00ff', '#e0f000ff', '#e1f000ff', '#e2f100ff', '#e3f100ff', '#e4f200ff', '#e5f200ff', '#e6f300ff', '#e7f300ff', '#e8f400ff', '#e9f500ff', '#eaf500ff', '#ebf600ff', '#edf600ff', '#eef700ff', '#eff700ff', '#f0f800ff', '#f1f800ff', '#f2f900ff', '#f3f900ff', '#f4fa00ff', '#f5fa00ff', '#f6fb00ff', '#f7fb00ff', '#f8fc00ff', '#f9fc00ff', '#fafd00ff', '#fbfd00ff', '#fcfe00ff', '#fdfe00ff', '#feff00ff', '#ffff00ff', '#ffff00ff', '#fffe00ff', '#fffd00ff', '#fffc00ff', '#fffb00ff', '#fffa00ff', '#fff900ff', '#fff800ff', '#fff700ff', '#fff600ff', '#fff500ff', '#fff400ff', '#fff300ff', '#fff200ff', '#fff100ff', '#fff000ff', '#ffef00ff', '#ffee00ff', '#ffed00ff', '#ffeb00ff', '#ffea00ff', '#ffe900ff', '#ffe800ff', '#ffe700ff', '#ffe600ff', '#ffe500ff', '#ffe400ff', '#ffe300ff', '#ffe200ff', '#ffe100ff', '#ffe000ff', '#ffdf00ff', '#ffde00ff', '#ffdd00ff', '#ffdc00ff', '#ffdb00ff', '#ffda00ff', '#ffd900ff', '#ffd800ff', '#ffd700ff', '#ffd600ff', '#ffd500ff', '#ffd400ff', '#ffd300ff', '#ffd200ff', '#ffd100ff', '#ffd000ff', '#ffcf00ff', '#ffce00ff', '#ffcd00ff', '#ffcc00ff', '#ffcb00ff', '#ffca00ff', '#ffc900ff', '#ffc800ff', '#ffc700ff', '#ffc600ff', '#ffc500ff', '#ffc300ff', '#ffc200ff', '#ffc100ff', '#ffc000ff', '#ffbf00ff', '#ffbe00ff', '#ffbd00ff', '#ffbc00ff', '#ffbb00ff', '#ffba00ff', '#ffb900ff', '#ffb800ff', '#ffb700ff', '#ffb600ff', '#ffb500ff', '#ffb400ff', '#ffb300ff', '#ffb200ff', '#ffb100ff', '#ffb000ff', '#ffaf00ff', '#ffae00ff', '#ffad00ff', '#ffac00ff', '#ffab00ff', '#ffaa00ff', '#ffa900ff', '#ffa800ff', '#ffa700ff', '#ffa600ff', '#ffa500ff', '#ffa400ff', '#ffa300ff', '#ffa200ff', '#ffa100ff', '#ffa000ff', '#ff9f00ff', '#ff9e00ff', '#ff9c00ff', '#ff9b00ff', '#ff9a00ff', '#ff9900ff', '#ff9800ff', '#ff9700ff', '#ff9600ff', '#ff9500ff', '#ff9400ff', '#ff9300ff', '#ff9200ff', '#ff9100ff', '#ff9000ff', '#ff8f00ff', '#ff8e00ff', '#ff8d00ff', '#ff8c00ff', '#ff8b00ff', '#ff8a00ff', '#ff8900ff', '#ff8800ff', '#ff8700ff', '#ff8600ff', '#ff8500ff', '#ff8400ff', '#ff8300ff', '#ff8200ff', '#ff8100ff', '#ff8000ff', '#ff7f00ff', '#ff7e00ff', '#ff7d00ff', '#ff7c00ff', '#ff7b00ff', '#ff7a00ff', '#ff7900ff', '#ff7800ff', '#ff7700ff', '#ff7500ff', '#ff7400ff', '#ff7300ff', '#ff7200ff', '#ff7100ff', '#ff7000ff', '#ff6f00ff', '#ff6e00ff', '#ff6d00ff', '#ff6c00ff', '#ff6b00ff', '#ff6a00ff', '#ff6900ff', '#ff6800ff', '#ff6700ff', '#ff6600ff', '#ff6500ff', '#ff6400ff', '#ff6300ff', '#ff6200ff', '#ff6100ff', '#ff6000ff', '#ff5f00ff', '#ff5e00ff', '#ff5d00ff', '#ff5c00ff', '#ff5b00ff', '#ff5a00ff', '#ff5900ff', '#ff5800ff', '#ff5700ff', '#ff5600ff', '#ff5500ff', '#ff5400ff', '#ff5300ff', '#ff5200ff', '#ff5100ff', '#ff5000ff', '#ff4f00ff', '#ff4d00ff', '#ff4c00ff', '#ff4b00ff', '#ff4a00ff', '#ff4900ff', '#ff4800ff', '#ff4700ff', '#ff4600ff', '#ff4500ff', '#ff4400ff', '#ff4300ff', '#ff4200ff', '#ff4100ff', '#ff4000ff', '#ff3f00ff', '#ff3e00ff', '#ff3d00ff', '#ff3c00ff', '#ff3b00ff', '#ff3a00ff', '#ff3900ff', '#ff3800ff', '#ff3700ff', '#ff3600ff', '#ff3500ff', '#ff3400ff', '#ff3300ff', '#ff3200ff', '#ff3100ff', '#ff3000ff', '#ff2f00ff', '#ff2e00ff', '#ff2d00ff', '#ff2c00ff', '#ff2b00ff', '#ff2a00ff', '#ff2900ff', '#ff2800ff', '#ff2600ff', '#ff2500ff', '#ff2400ff', '#ff2300ff', '#ff2200ff', '#ff2100ff', '#ff2000ff', '#ff1f00ff', '#ff1e00ff', '#ff1d00ff', '#ff1c00ff', '#ff1b00ff', '#ff1a00ff', '#ff1900ff', '#ff1800ff', '#ff1700ff', '#ff1600ff', '#ff1500ff', '#ff1400ff', '#ff1300ff', '#ff1200ff', '#ff1100ff', '#ff1000ff', '#ff0f00ff', '#ff0e00ff', '#ff0d00ff', '#ff0c00ff', '#ff0b00ff', '#ff0a00ff', '#ff0900ff', '#ff0800ff', '#ff0700ff', '#ff0600ff', '#ff0500ff', '#ff0400ff', '#ff0300ff', '#ff0200ff', '#ff0100ff', '#ff0000ff']);
+    
+
+    color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.x = d3.scale.linear()
+              .domain([48.8925380952381, 70.38397047619046])
+              .range([0, 450 - 50]);
+
+    color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.legend = L.control({position: 'topright'});
+    color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.legend.onAdd = function (map) {var div = L.DomUtil.create('div', 'legend'); return div};
+    color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.legend.addTo(map_1ea3a0274f13f9c1324d569ab63b7b58);
+
+    color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.xAxis = d3.svg.axis()
+        .scale(color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.x)
+        .orient("top")
+        .tickSize(1)
+        .tickValues([48.8925380952381, 59.63825428571428, 70.38397047619046]);
+
+    color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.svg = d3.select(".legend.leaflet-control").append("svg")
+        .attr("id", 'legend')
+        .attr("width", 450)
+        .attr("height", 40);
+
+    color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.g = color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.svg.append("g")
+        .attr("class", "key")
+        .attr("fill", "black")
+        .attr("transform", "translate(25,16)");
+
+    color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.g.selectAll("rect")
+        .data(color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.color.range().map(function(d, i) {
+          return {
+            x0: i ? color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.x(color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.color.domain()[i - 1]) : color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.x.range()[0],
+            x1: i < color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.color.domain().length ? color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.x(color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.color.domain()[i]) : color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.x.range()[1],
+            z: d
+          };
+        }))
+      .enter().append("rect")
+        .attr("height", 40 - 30)
+        .attr("x", function(d) { return d.x0; })
+        .attr("width", function(d) { return d.x1 - d.x0; })
+        .style("fill", function(d) { return d.z; });
+
+    color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.g.call(color_map_4a7d8dc20e21fc0a6b0e067e30c394e0.xAxis).append("text")
+        .attr("class", "caption")
+        .attr("y", 21)
+        .attr("fill", "black")
+        .text("Score de secheresse predit");
+</script>
+</html>
